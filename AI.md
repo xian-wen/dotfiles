@@ -192,6 +192,50 @@ Uninstall MiMo Code.
 mimo uninstall
 ```
 
+## AtomCode
+
+### Install
+
+[Install AtomCode](https://atomcode.atomgit.com/docs/en/getting-started.html).
+
+```bash
+brew install --cask atomcode
+```
+
+Or [install with curl](https://atomcode.atomgit.com/docs/en/getting-started.html).
+
+```bash
+curl -fsSL https://raw.atomgit.com/atomgit_atomcode/atomcode/raw/main/scripts/install.sh | sh
+```
+
+### Upgrade
+
+Upgrade AtomCode.
+
+```bash
+brew upgrade --cask atomcode
+```
+
+If installed with curl, run
+
+```bash
+atomcode upgrade
+```
+
+### Uninstall
+
+Uninstall AtomCode.
+
+```bash
+brew uninstall --cask atomcode
+```
+
+If installed with curl, [run](https://atomcode.atomgit.com/docs/en/getting-started.html).
+
+```bash
+atomcode uninstall
+```
+
 ## Cline
 
 ### Install
