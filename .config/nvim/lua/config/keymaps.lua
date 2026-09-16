@@ -1,6 +1,12 @@
 local map = vim.keymap.set
 local unmap = vim.keymap.del
 
+-- Up/Down
+map({ "n", "x" }, "j", "v:count == 0 ? 'gj' : 'j'", { desc = "Down", expr = true })
+map({ "n", "x" }, "<Down>", "v:count == 0 ? 'gj' : 'j'", { desc = "Down", expr = true })
+map({ "n", "x" }, "k", "v:count == 0 ? 'gk' : 'k'", { desc = "Up", expr = true })
+map({ "n", "x" }, "<Up>", "v:count == 0 ? 'gk' : 'k'", { desc = "Up", expr = true })
+
 -- Buffers
 map("n", "<C-n>", "<Cmd>bnext<CR>", { desc = "Next Buffer" })
 map("n", "<C-p>", "<Cmd>bprevious<CR>", { desc = "Prev Buffer" })
