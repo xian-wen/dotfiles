@@ -43,14 +43,14 @@ map("n", "<Leader><Tab>o", "<Cmd>tabonly<CR>", { desc = "Close Other Tabs" })
 -- Clear search
 map("n", "<Esc>", "<Cmd>nohlsearch<CR><Esc>", { desc = "Escape and Clear hlsearch" })
 
--- Clear search, diff update and redraw
--- Taken from runtime/lua/_editor.lua
-map(
-  "n",
-  "<Leader>uu",
-  "<Cmd>nohlsearch<Bar>diffupdate<Bar>normal! <C-L><CR>",
-  { desc = "Redraw / Clear hlsearch / Diff Update" }
-)
+-- Clear search, multicursor, diff update and redraw.
+map("n", "<Leader>uu", function()
+  local multicursor_ns = vim.api.nvim_create_namespace("nvim.multicursor")
+  vim.cmd.nohlsearch()
+  vim.api.nvim_buf_clear_namespace(0, multicursor_ns, 0, -1)
+  vim.cmd.diffupdate()
+  vim.cmd("normal! " .. vim.keycode("<C-L>"))
+end, { desc = "Clear hlsearch & multicursor / Diff Update / Redraw" })
 
 -- Add undo break-points
 map("i", ",", ",<C-g>u")
