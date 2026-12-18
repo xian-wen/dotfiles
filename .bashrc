@@ -127,11 +127,6 @@ if ! shopt -oq posix; then
   fi
 fi
 
-# CS162
-if [ -f ~/.cs162.bashrc ]; then
-  . ~/.cs162.bashrc
-fi
-
 # Aliases
 alias lazyvim='NVIM_APPNAME="lazyvim" nvim'
 alias nvchad='NVIM_APPNAME="nvchad" nvim'
