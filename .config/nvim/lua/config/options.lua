@@ -1,5 +1,5 @@
 local g = vim.g
-local o = vim.opt
+local o = vim.o
 
 g.mapleader = " " -- value of <Leader>
 g.maplocalleader = " " -- value of <LocalLeader>
@@ -56,7 +56,7 @@ o.sessionoptions = { -- options for :mksession
 }
 o.shiftround = true -- round indent to multiple of shiftwidth
 o.shiftwidth = 2 -- number of spaces to use for (auto)indent step
-o.shortmess:append("I") -- list of flags, reduce length of messages
+o.shortmess = o.shortmess .. "I" -- list of flags, reduce length of messages
 o.showmode = false -- message on status line to show current mode
 o.sidescrolloff = 8 -- min. nr. of columns to left and right of cursor
 o.signcolumn = "yes" -- when and how to display the sign column
