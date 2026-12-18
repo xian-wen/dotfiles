@@ -8,13 +8,15 @@ if status is-interactive
     set -g fish_key_bindings fish_vi_key_bindings
 end
 
+# Homebrew
+# Put this at top so that app installed by Homebrew can be found.
+if test -x /home/linuxbrew/.linuxbrew/bin/brew
+    /home/linuxbrew/.linuxbrew/bin/brew shellenv | source
+end
+
 if test -d "$HOME/.local/bin"
     set -gx PATH $HOME/.local/bin $PATH
 end
-
-# Homebrew
-# Put this at top so that app installed by Homebrew can be found.
-/home/linuxbrew/.linuxbrew/bin/brew shellenv | source
 
 # rustup
 if test -d "$HOME/.cargo/bin"
@@ -68,6 +70,13 @@ if test -d "/mnt/c/Users/$USER/AppData/Local/Android/Sdk"
     set -gx PATH $ANDROID_HOME/cmdline-tools/latest/bin $PATH
     set -gx PATH $ANDROID_HOME/emulator $PATH
 end
+
+# Added by codearts installer
+fish_add_path /home/xianwen/.codeartsdoer/installers
+
+# QODER_DISPATCHER_PATH v1
+fish_add_path -p -m $HOME/.qoder/entry
+# END QODER_DISPATCHER_PATH v1
 
 # Starship
 # Avoid Executing command "/usr/bin/git" timed out.

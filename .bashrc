@@ -131,13 +131,15 @@ fi
 alias lazyvim='NVIM_APPNAME="lazyvim" nvim'
 alias nvchad='NVIM_APPNAME="nvchad" nvim'
 
+# Homebrew
+# Put this at top so that app installed by Homebrew can be found.
+if [ -x /home/linuxbrew/.linuxbrew/bin/brew ]; then
+  eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+fi
+
 if [ -d "$HOME/.local/bin" ]; then
   export PATH=$HOME/.local/bin:$PATH
 fi
-
-# Homebrew
-# Put this at top so that app installed by Homebrew can be found.
-eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
 
 # rustup
 if [ -d "$HOME/.cargo/bin" ]; then
@@ -150,7 +152,7 @@ if command -v register-python-argcomplete &>/dev/null; then
 fi
 
 # Fast Node Manager
-if command -v register-python-argcomplete &>/dev/null; then
+if command -v fnm &>/dev/null; then
   eval "$(fnm env --use-on-cd --shell bash)"
   eval "$(fnm completions --shell bash)"
 fi

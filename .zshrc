@@ -128,13 +128,15 @@ alias nvchad='NVIM_APPNAME="nvchad" nvim'
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
+# Homebrew
+# Put this at top so that app installed by Homebrew can be found.
+if [ -x /home/linuxbrew/.linuxbrew/bin/brew ]; then
+  eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+fi
+
 if [ -d "$HOME/.local/bin" ]; then
   export PATH=$HOME/.local/bin:$PATH
 fi
-
-# Homebrew
-# Put this at top so that app installed by Homebrew can be found.
-eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
 
 # rustup
 if [ -d "$HOME/.cargo/bin" ]; then
