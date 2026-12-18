@@ -196,6 +196,13 @@ if [ -d "/mnt/c/Users/$USER/AppData/Local/Android/Sdk" ]; then
   path_prepend "$ANDROID_HOME/emulator"
 fi
 
+# Added by codearts installer
+path_prepend "$HOME/.codeartsdoer/installers"
+
+# QODER_DISPATCHER_PATH v1
+path_prepend "$HOME/.qoder/entry"
+# END QODER_DISPATCHER_PATH v1
+
 # Starship
 # Avoid Executing command "/usr/bin/git" timed out.
 # Ref: https://starship.rs/faq/#why-do-i-see-executing-command-timed-out-warnings
