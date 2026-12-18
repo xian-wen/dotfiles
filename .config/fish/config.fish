@@ -37,12 +37,6 @@ else
     set -gx EDITOR vim
 end
 
-# Codeium: No heartbeat executed
-set -gx no_proxy 127.0.0.1
-
-# MiMo Code
-fish_add_path -P $HOME/.mimocode/bin
-
 # Replace man with batman.
 if command -q batman
     batman --export-env | source
@@ -62,6 +56,12 @@ if test -d "/mnt/c/Users/$USER/AppData/Local/Android/Sdk"
     fish_add_path -P $ANDROID_HOME/cmdline-tools/latest/bin
     fish_add_path -P $ANDROID_HOME/emulator
 end
+
+# Codeium: No heartbeat executed
+set -gx no_proxy 127.0.0.1
+
+# MiMo Code
+fish_add_path -P $HOME/.mimocode/bin
 
 # Added by codearts installer
 fish_add_path -P $HOME/.codeartsdoer/installers

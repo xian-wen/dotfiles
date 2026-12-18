@@ -170,12 +170,6 @@ else
   export EDITOR=vim
 fi
 
-# Codeium: No heartbeat executed
-export no_proxy=127.0.0.1
-
-# MiMo Code
-path_prepend "$HOME/.mimocode/bin"
-
 # Replace man with batman.
 if command -v batman &>/dev/null; then
   eval "$(batman --export-env)"
@@ -195,6 +189,12 @@ if [ -d "/mnt/c/Users/$USER/AppData/Local/Android/Sdk" ]; then
   path_prepend "$ANDROID_HOME/cmdline-tools/latest/bin"
   path_prepend "$ANDROID_HOME/emulator"
 fi
+
+# Codeium: No heartbeat executed
+export no_proxy=127.0.0.1
+
+# MiMo Code
+path_prepend "$HOME/.mimocode/bin"
 
 # Added by codearts installer
 path_prepend "$HOME/.codeartsdoer/installers"
