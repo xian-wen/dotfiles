@@ -64,10 +64,10 @@ if test -d "/mnt/c/Users/$USER/AppData/Local/Android/Sdk"
 end
 
 # Added by codearts installer
-fish_add_path /home/xianwen/.codeartsdoer/installers
+fish_add_path -P $HOME/.codeartsdoer/installers
 
 # QODER_DISPATCHER_PATH v1
-fish_add_path -p -m $HOME/.qoder/entry
+fish_add_path -P $HOME/.qoder/entry
 # END QODER_DISPATCHER_PATH v1
 
 # Starship
