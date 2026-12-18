@@ -14,14 +14,10 @@ if test -x /home/linuxbrew/.linuxbrew/bin/brew
     /home/linuxbrew/.linuxbrew/bin/brew shellenv | source
 end
 
-if test -d "$HOME/.local/bin"
-    set -gx PATH $HOME/.local/bin $PATH
-end
+fish_add_path -P $HOME/.local/bin
 
 # rustup
-if test -d "$HOME/.cargo/bin"
-    set -gx PATH $HOME/.cargo/bin $PATH
-end
+fish_add_path -P $HOME/.cargo/bin
 
 # pipx
 if command -q register-python-argcomplete
@@ -45,9 +41,7 @@ end
 set -gx no_proxy 127.0.0.1
 
 # MiMo Code
-if test -d "$HOME/.mimocode/bin"
-    set -gx PATH $HOME/.mimocode/bin $PATH
-end
+fish_add_path -P $HOME/.mimocode/bin
 
 # Replace man with batman.
 if command -q batman
@@ -60,15 +54,13 @@ if command -q fzf
 end
 
 # Flutter & Android SDK
-if test -d "$HOME/flutter/bin"
-    set -gx PATH $HOME/flutter/bin $PATH
-end
+fish_add_path -P $HOME/flutter/bin
 if test -d "/mnt/c/Users/$USER/AppData/Local/Android/Sdk"
     set -gx ANDROID_HOME "/mnt/c/Users/$USER/AppData/Local/Android/Sdk"
     set -gx ANDROID_SDK_ROOT $ANDROID_HOME
-    set -gx PATH $ANDROID_HOME/platform-tools $PATH
-    set -gx PATH $ANDROID_HOME/cmdline-tools/latest/bin $PATH
-    set -gx PATH $ANDROID_HOME/emulator $PATH
+    fish_add_path -P $ANDROID_HOME/platform-tools
+    fish_add_path -P $ANDROID_HOME/cmdline-tools/latest/bin
+    fish_add_path -P $ANDROID_HOME/emulator
 end
 
 # Added by codearts installer
