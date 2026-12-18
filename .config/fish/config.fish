@@ -10,7 +10,7 @@ end
 
 # Homebrew
 # Put this at top so that app installed by Homebrew can be found.
-if test -x /home/linuxbrew/.linuxbrew/bin/brew
+if test -x /home/linuxbrew/.linuxbrew/bin/brew; and test -z "$HOMEBREW_PREFIX"
     /home/linuxbrew/.linuxbrew/bin/brew shellenv | source
 end
 

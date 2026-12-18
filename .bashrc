@@ -143,7 +143,7 @@ path_prepend() {
 
 # Homebrew
 # Put this at top so that app installed by Homebrew can be found.
-if [ -x /home/linuxbrew/.linuxbrew/bin/brew ]; then
+if [ -x /home/linuxbrew/.linuxbrew/bin/brew ] && [ -z "${HOMEBREW_PREFIX:-}" ]; then
   eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
 fi
 
