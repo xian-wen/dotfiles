@@ -506,7 +506,7 @@ sh -c 'rm "$(command -v 'starship')"'
 Install below, [bat](#bat), [fd](#fd), [Lazygit](#lazygit), [node](#fast-node-manager), [cargo](#rustup), [Tree-sitter CLI](#tree-sitter-cli), and [GitHub CLI](#github-cli). (Ref: [heading ids and links in markdown](https://docs.gitlab.com/ee/user/markdown.html#heading-ids-and-links))
 
 ```bash
-brew install ripgrep xclip
+brew install ripgrep wl-clipboard
 ```
 
 #### Install from package
@@ -776,7 +776,7 @@ rm -rf ~/.cache/nvchad/
 Install below, [bat](#bat), and [fzf](#fzf). (Ref: [heading ids and links in markdown](https://docs.gitlab.com/ee/user/markdown.html#heading-ids-and-links))
 
 ```bash
-brew install ripgrep xclip universal-ctags global
+brew install ripgrep wl-clipboard universal-ctags global
 ```
 
 #### Install from package
