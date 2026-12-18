@@ -131,20 +131,26 @@ fi
 alias lazyvim='NVIM_APPNAME="lazyvim" nvim'
 alias nvchad='NVIM_APPNAME="nvchad" nvim'
 
+# Prepend a directory to PATH if it exists and isn't already included.
+path_prepend() {
+  local dir=${1%/}
+  [ -d "$dir" ] || return 0
+  case ":$PATH:" in
+    *":$dir:"*) ;;
+    *) PATH="$dir:$PATH" ;;
+  esac
+}
+
 # Homebrew
 # Put this at top so that app installed by Homebrew can be found.
 if [ -x /home/linuxbrew/.linuxbrew/bin/brew ]; then
   eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
 fi
 
-if [ -d "$HOME/.local/bin" ]; then
-  export PATH=$HOME/.local/bin:$PATH
-fi
+path_prepend "$HOME/.local/bin"
 
 # rustup
-if [ -d "$HOME/.cargo/bin" ]; then
-  export PATH=$HOME/.cargo/bin:$PATH
-fi
+path_prepend "$HOME/.cargo/bin"
 
 # pipx
 if command -v register-python-argcomplete &>/dev/null; then
@@ -168,9 +174,7 @@ fi
 export no_proxy=127.0.0.1
 
 # MiMo Code
-if [ -d "$HOME/.mimocode/bin" ]; then
-  export PATH=$HOME/.mimocode/bin:$PATH
-fi
+path_prepend "$HOME/.mimocode/bin"
 
 # Replace man with batman.
 if command -v batman &>/dev/null; then
@@ -183,15 +187,13 @@ if command -v fzf &>/dev/null; then
 fi
 
 # Flutter & Android SDK
-if [ -d "$HOME/flutter/bin" ]; then
-  export PATH="$HOME/flutter/bin:$PATH"
-fi
+path_prepend "$HOME/flutter/bin"
 if [ -d "/mnt/c/Users/$USER/AppData/Local/Android/Sdk" ]; then
   export ANDROID_HOME="/mnt/c/Users/$USER/AppData/Local/Android/Sdk"
   export ANDROID_SDK_ROOT="$ANDROID_HOME"
-  export PATH="$ANDROID_HOME/platform-tools:$PATH"
-  export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
-  export PATH="$ANDROID_HOME/emulator:$PATH"
+  path_prepend "$ANDROID_HOME/platform-tools"
+  path_prepend "$ANDROID_HOME/cmdline-tools/latest/bin"
+  path_prepend "$ANDROID_HOME/emulator"
 fi
 
 # Starship
