@@ -4,6 +4,8 @@ local o = vim.o
 g.mapleader = " " -- value of <Leader>
 g.maplocalleader = " " -- value of <LocalLeader>
 
+g.clipboard = vim.env.SSH_CONNECTION and "osc52" or nil -- use OSC 52 over SSH (requires OSC 52 read support, e.g. kitty)
+
 g.loaded_node_provider = 0 -- disable node provider
 g.loaded_perl_provider = 0 -- disable perl provider
 g.loaded_python3_provider = 0 -- disable python3 provider
