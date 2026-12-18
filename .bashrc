@@ -131,6 +131,10 @@ fi
 alias lazyvim='NVIM_APPNAME="lazyvim" nvim'
 alias nvchad='NVIM_APPNAME="nvchad" nvim'
 
+if [ -d "$HOME/.local/bin" ]; then
+  export PATH=$HOME/.local/bin:$PATH
+fi
+
 # Homebrew
 # Put this at top so that app installed by Homebrew can be found.
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
@@ -142,7 +146,6 @@ fi
 
 # pipx
 if command -v register-python-argcomplete &>/dev/null; then
-  export PATH=$HOME/.local/bin:$PATH
   eval "$(register-python-argcomplete pipx)"
 fi
 

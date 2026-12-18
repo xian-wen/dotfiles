@@ -128,6 +128,10 @@ alias nvchad='NVIM_APPNAME="nvchad" nvim'
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
+if [ -d "$HOME/.local/bin" ]; then
+  export PATH=$HOME/.local/bin:$PATH
+fi
+
 # Homebrew
 # Put this at top so that app installed by Homebrew can be found.
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
@@ -139,7 +143,6 @@ fi
 
 # pipx
 if command -v register-python-argcomplete &> /dev/null; then
-  export PATH=$HOME/.local/bin:$PATH
   eval "$(register-python-argcomplete pipx)"
 fi
 

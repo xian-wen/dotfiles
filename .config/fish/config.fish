@@ -8,6 +8,10 @@ if status is-interactive
     set -g fish_key_bindings fish_vi_key_bindings
 end
 
+if test -d "$HOME/.local/bin"
+    set -gx PATH $HOME/.local/bin $PATH
+end
+
 # Homebrew
 # Put this at top so that app installed by Homebrew can be found.
 /home/linuxbrew/.linuxbrew/bin/brew shellenv | source
@@ -19,7 +23,6 @@ end
 
 # pipx
 if command -q register-python-argcomplete
-    set -gx PATH $HOME/.local/bin $PATH
     register-python-argcomplete --shell fish pipx | source
 end
 
