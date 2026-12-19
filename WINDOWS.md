@@ -83,7 +83,7 @@ winget install starship
 Copy `windows/powershell/Microsoft.PowerShell_profile.ps1` into the directory of `$PROFILE` to [use Starship](https://starship.rs/#powershell).
 
 ```powershell
-cp ~/.dotfiles/windows/powershell/Microsoft.PowerShell_profile.ps1 /mnt/c/Users/Xianwen/Documents/PowerShell
+cp $HOME/.dotfiles/windows/powershell/Microsoft.PowerShell_profile.ps1 /mnt/c/Users/$USER/Documents/PowerShell
 ```
 
 ### Upgrade
@@ -125,7 +125,7 @@ Or manually install [Nerd Fonts](https://www.nerdfonts.com/font-downloads) in `S
 Copy `windows/powershell/Microsoft.PowerShell_profile.ps1` into the directory of `$PROFILE` to [use Oh My Posh](https://ohmyposh.dev/docs/installation/prompt) and [set the theme](https://ohmyposh.dev/docs/installation/customize#themes).
 
 ```powershell
-cp ~/.dotfiles/windows/powershell/Microsoft.PowerShell_profile.ps1 /mnt/c/Users/Xianwen/Documents/PowerShell
+cp $HOME/.dotfiles/windows/powershell/Microsoft.PowerShell_profile.ps1 /mnt/c/Users/$USER/Documents/PowerShell
 ```
 
 [Display available themes](https://ohmyposh.dev/docs/themes).
@@ -177,7 +177,7 @@ Install-Module posh-git -Scope CurrentUser -Force
 Copy `windows/powershell/Microsoft.PowerShell_profile.ps1` into the directory of `$PROFILE` to [import the module](https://github.com/dahlbyk/posh-git?tab=readme-ov-file#using-posh-git).
 
 ```powershell
-cp ~/.dotfiles/windows/powershell/Microsoft.PowerShell_profile.ps1 /mnt/c/Users/Xianwen/Documents/PowerShell
+cp $HOME/.dotfiles/windows/powershell/Microsoft.PowerShell_profile.ps1 /mnt/c/Users/$USER/Documents/PowerShell
 ```
 
 ### Update
@@ -211,7 +211,7 @@ Install-Module PSReadLine -Scope CurrentUser -Force
 Copy `windows/powershell/Microsoft.PowerShell_profile.ps1` into the directory of `$PROFILE` to [import the module](https://github.com/PowerShell/PSReadLine?tab=readme-ov-file#post-installation) and [update configuration](https://github.com/PowerShell/PSReadLine?tab=readme-ov-file#usage).
 
 ```powershell
-cp ~/.dotfiles/windows/powershell/Microsoft.PowerShell_profile.ps1 /mnt/c/Users/Xianwen/Documents/PowerShell
+cp $HOME/.dotfiles/windows/powershell/Microsoft.PowerShell_profile.ps1 /mnt/c/Users/$USER/Documents/PowerShell
 ```
 
 ### Update
@@ -455,7 +455,7 @@ winget install Schniz.fnm
 Copy `windows/powershell/Microsoft.PowerShell_profile.ps1` into the directory of `$PROFILE` to [do shell setup](https://github.com/Schniz/fnm#powershell) and [enable completions](https://github.com/Schniz/fnm#completions).
 
 ```powershell
-cp ~/.dotfiles/windows/powershell/Microsoft.PowerShell_profile.ps1 /mnt/c/Users/Xianwen/Documents/PowerShell
+cp $HOME/.dotfiles/windows/powershell/Microsoft.PowerShell_profile.ps1 /mnt/c/Users/$USER/Documents/PowerShell
 ```
 
 [Install Node.js](https://github.com/Schniz/fnm/blob/master/docs/commands.md#fnm-install) (latest LTS version).

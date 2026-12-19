@@ -119,13 +119,13 @@ git clone git@github.com:xian-wen/dotfiles.git ~/.dotfiles/
 Create a symbolic link to [enable SSH to Github over HTTPS](https://docs.github.com/en/authentication/troubleshooting-ssh/using-ssh-over-the-https-port#enabling-ssh-connections-over-https).
 
 ```bash
-ln -sf /home/xianwen/.dotfiles/.ssh/config ~/.ssh/
+ln -sf $HOME/.dotfiles/.ssh/config $HOME/.ssh/
 ```
 
 Create a symbolic link to [add metadata to Windows files](https://learn.microsoft.com/en-us/windows/wsl/wsl-config#automount-options) to support Linux system permissions.
 
 ```bash
-sudo ln -sf /home/xianwen/.dotfiles/wsl.conf /etc/
+sudo ln -sf $HOME/.dotfiles/wsl.conf /etc/
 ```
 
 ### Errors
@@ -158,9 +158,9 @@ sudo apt install build-essential procps curl file git
 Create a symbolic link to [add Homebrew to PATH](https://docs.brew.sh/Homebrew-on-Linux#install).
 
 ```bash
-ln -sf /home/xianwen/.dotfiles/.bashrc ~/
-ln -sf /home/xianwen/.dotfiles/.config/fish/ ~/.config/
-ln -sf /home/xianwen/.dotfiles/.zshrc ~/
+ln -sf $HOME/.dotfiles/.bashrc $HOME/
+ln -sf $HOME/.dotfiles/.config/fish/ $HOME/.config/
+ln -sf $HOME/.dotfiles/.zshrc $HOME/
 ```
 
 ### Update
@@ -241,7 +241,7 @@ chsh -s $(which fish)
 Create a symbolic link to update configuration.
 
 ```bash
-ln -sf /home/xianwen/.dotfiles/.config/fish/ ~/.config/
+ln -sf $HOME/.dotfiles/.config/fish/ $HOME/.config/
 ```
 
 ### Upgrade
@@ -300,7 +300,7 @@ If needs to input password, manually [modify /etc/passwd](https://serverfault.co
 
 ```text
 root:x:0:0:root:/root:bash
-xianwen:x:1000:1000:,,,:/home/xianwen:/usr/bin/zsh
+<username>:x:1000:1000,,,:/home/<username>:/usr/bin/zsh
 ```
 
 [Install Powerline fonts](https://github.com/powerline/fonts?tab=readme-ov-file#quick-installation).
@@ -348,7 +348,7 @@ git clone --depth=1 https://github.com/zsh-users/zsh-syntax-highlighting.git ${Z
 Create a symbolic link to update configuration.
 
 ```bash
-ln -sf /home/xianwen/.dotfiles/.zshrc ~/
+ln -sf $HOME/.dotfiles/.zshrc $HOME/
 ```
 
 ### Update
@@ -456,15 +456,15 @@ curl -sS https://starship.rs/install.sh | sh
 Create a symbolic link to [use Starship](https://starship.rs/guide/#step-2-set-up-your-shell-to-use-starship).
 
 ```bash
-ln -sf /home/xianwen/.dotfiles/.bashrc ~/
-ln -sf /home/xianwen/.dotfiles/.config/fish/ ~/.config/
-ln -sf /home/xianwen/.dotfiles/.zshrc ~/
+ln -sf $HOME/.dotfiles/.bashrc $HOME/
+ln -sf $HOME/.dotfiles/.config/fish/ $HOME/.config/
+ln -sf $HOME/.dotfiles/.zshrc $HOME/
 ```
 
 Create a symbolic link to update configuration.
 
 ```bash
-ln -sf /home/xianwen/.dotfiles/.config/starship.toml ~/.config/
+ln -sf $HOME/.dotfiles/.config/starship.toml $HOME/.config/
 ```
 
 ### Upgrade
@@ -552,15 +552,15 @@ sudo make install
 Create a symbolic link to update configuration.
 
 ```bash
-ln -sf /home/xianwen/.dotfiles/.config/nvim/ ~/.config/
+ln -sf $HOME/.dotfiles/.config/nvim/ $HOME/.config/
 ```
 
 Create a symbolic link to set `EDITOR` to `nvim`.
 
 ```bash
-ln -sf /home/xianwen/.dotfiles/.bashrc ~/
-ln -sf /home/xianwen/.dotfiles/.config/fish/ ~/.config/
-ln -sf /home/xianwen/.dotfiles/.zshrc ~/
+ln -sf $HOME/.dotfiles/.bashrc $HOME/
+ln -sf $HOME/.dotfiles/.config/fish/ $HOME/.config/
+ln -sf $HOME/.dotfiles/.zshrc $HOME/
 ```
 
 #### Plugins
@@ -576,7 +576,7 @@ nvim
 Create a symbolic link to [enable X11 forwarding over SSH](https://vi.stackexchange.com/questions/84/how-can-i-copy-text-to-the-system-clipboard-from-vim), so that clipboard can be used on remote machines.
 
 ```bash
-ln -sf /home/xianwen/.dotfiles/.ssh/config ~/.ssh/
+ln -sf $HOME/.dotfiles/.ssh/config $HOME/.ssh/
 ```
 
 ### Upgrade
@@ -676,15 +676,15 @@ git clone https://github.com/LazyVim/starter ~/.config/lazyvim/
 Create a symbolic link to update configuration.
 
 ```bash
-ln -sf /home/xianwen/.dotfiles/.config/lazyvim/ ~/.config/
+ln -sf $HOME/.dotfiles/.config/lazyvim/ $HOME/.config/
 ```
 
 Create a symbolic link to [maintain multiple configurations](https://github.com/nvim-lua/kickstart.nvim?tab=readme-ov-file#faq), so that LazyVim can be opened with `lazyvim` instead of `NVIM_APPNAME="lazyvim" nvim`.
 
 ```bash
-ln -sf /home/xianwen/.dotfiles/.bashrc ~/
-ln -sf /home/xianwen/.dotfiles/.config/fish/ ~/.config/
-ln -sf /home/xianwen/.dotfiles/.zshrc ~/
+ln -sf $HOME/.dotfiles/.bashrc $HOME/
+ln -sf $HOME/.dotfiles/.config/fish/ $HOME/.config/
+ln -sf $HOME/.dotfiles/.zshrc $HOME/
 ```
 
 Open LazyVim and plugins will be automatically installed by [lazy.nvim](https://lazy.folke.io/).
@@ -725,15 +725,15 @@ git clone https://github.com/NvChad/starter ~/.config/nvchad/
 Create a symbolic link to update configuration.
 
 ```bash
-ln -sf /home/xianwen/.dotfiles/.config/nvchad/ ~/.config/
+ln -sf $HOME/.dotfiles/.config/nvchad/ $HOME/.config/
 ```
 
 Create a symbolic link to [maintain multiple configurations](https://github.com/nvim-lua/kickstart.nvim?tab=readme-ov-file#faq), so that NvChad can be opened with `nvchad` instead of `NVIM_APPNAME="nvchad" nvim`.
 
 ```bash
-ln -sf /home/xianwen/.dotfiles/.bashrc ~/
-ln -sf /home/xianwen/.dotfiles/.config/fish/ ~/.config/
-ln -sf /home/xianwen/.dotfiles/.zshrc ~/
+ln -sf $HOME/.dotfiles/.bashrc $HOME/
+ln -sf $HOME/.dotfiles/.config/fish/ $HOME/.config/
+ln -sf $HOME/.dotfiles/.zshrc $HOME/
 ```
 
 Open NvChad and plugins will be automatically installed by [lazy.nvim](https://lazy.folke.io/).
@@ -828,7 +828,7 @@ sudo make install
 Create a symbolic link to update configuration.
 
 ```bash
-ln -sf /home/xianwen/.dotfiles/.vimrc ~/
+ln -sf $HOME/.dotfiles/.vimrc $HOME/
 ```
 
 #### Plugins
@@ -941,7 +941,7 @@ git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
 Create a symbolic link to update configuration.
 
 ```bash
-ln -sf /home/xianwen/.dotfiles/.tmux.conf ~/
+ln -sf $HOME/.dotfiles/.tmux.conf $HOME/
 ```
 
 ### Upgrade
@@ -1000,9 +1000,9 @@ brew install bat-extras
 Create a symbolic link to [replace batman with man](https://github.com/eth-p/bat-extras/blob/master/doc/batman.md#as-a-replacement-for-man).
 
 ```bash
-ln -sf /home/xianwen/.dotfiles/.bashrc ~/
-ln -sf /home/xianwen/.dotfiles/.config/fish/ ~/.config/
-ln -sf /home/xianwen/.dotfiles/.zshrc ~/
+ln -sf $HOME/.dotfiles/.bashrc $HOME/
+ln -sf $HOME/.dotfiles/.config/fish/ $HOME/.config/
+ln -sf $HOME/.dotfiles/.zshrc $HOME/
 ```
 
 ### Upgrade
@@ -1119,9 +1119,9 @@ sudo apt install fzf
 Create a symbolic link to [set up shell integration](https://github.com/junegunn/fzf?tab=readme-ov-file#setting-up-shell-integration).
 
 ```bash
-ln -sf /home/xianwen/.dotfiles/.bashrc ~/
-ln -sf /home/xianwen/.dotfiles/.config/fish/ ~/.config/
-ln -sf /home/xianwen/.dotfiles/.zshrc ~/
+ln -sf $HOME/.dotfiles/.bashrc $HOME/
+ln -sf $HOME/.dotfiles/.config/fish/ $HOME/.config/
+ln -sf $HOME/.dotfiles/.zshrc $HOME/
 ```
 
 ### Upgrade
@@ -1320,9 +1320,9 @@ sudo apt install pipx
 Create a symbolic link to [do shell setup](https://pipx.pypa.io/stable/installation/#installation-options), and [enable completions](https://pipx.pypa.io/stable/installation/#shell-completion).
 
 ```bash
-ln -sf /home/xianwen/.dotfiles/.bashrc ~/
-ln -sf /home/xianwen/.dotfiles/.config/fish/ ~/.config/
-ln -sf /home/xianwen/.dotfiles/.zshrc ~/
+ln -sf $HOME/.dotfiles/.bashrc $HOME/
+ln -sf $HOME/.dotfiles/.config/fish/ $HOME/.config/
+ln -sf $HOME/.dotfiles/.zshrc $HOME/
 ```
 
 ### Upgrade
@@ -1411,9 +1411,9 @@ curl -fsSL https://fnm.vercel.app/install | bash
 Create a symbolic link to [do shell setup](https://github.com/Schniz/fnm?tab=readme-ov-file#shell-setup) (if installed with Homebrew), and [enable completions](https://github.com/Schniz/fnm?tab=readme-ov-file#completions).
 
 ```bash
-ln -sf /home/xianwen/.dotfiles/.bashrc ~/
-ln -sf /home/xianwen/.dotfiles/.config/fish/ ~/.config/
-ln -sf /home/xianwen/.dotfiles/.zshrc ~/
+ln -sf $HOME/.dotfiles/.bashrc $HOME/
+ln -sf $HOME/.dotfiles/.config/fish/ $HOME/.config/
+ln -sf $HOME/.dotfiles/.zshrc $HOME/
 ```
 
 [Install Node.js](https://github.com/Schniz/fnm/blob/master/docs/commands.md#fnm-install) (latest LTS version).
@@ -1477,8 +1477,8 @@ PROFILE=/dev/null bash -c 'curl -o- https://raw.githubusercontent.com/nvm-sh/nvm
 Create a symbolic link to [have it automatically sourced upon login](https://github.com/nvm-sh/nvm?tab=readme-ov-file#git-install).
 
 ```bash
-ln -sf /home/xianwen/.dotfiles/.bashrc ~/
-ln -sf /home/xianwen/.dotfiles/.zshrc ~/
+ln -sf $HOME/.dotfiles/.bashrc $HOME/
+ln -sf $HOME/.dotfiles/.zshrc $HOME/
 ```
 
 [Install Node.js](https://github.com/nvm-sh/nvm?tab=readme-ov-file#long-term-support) (latest LTS version).
@@ -1610,9 +1610,9 @@ curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 Then create a symbolic link to [configure the PATH environment variable](https://www.rust-lang.org/tools/install).
 
 ```bash
-ln -sf /home/xianwen/.dotfiles/.bashrc ~/
-ln -sf /home/xianwen/.dotfiles/.config/fish/ ~/.config/
-ln -sf /home/xianwen/.dotfiles/.zshrc ~/
+ln -sf $HOME/.dotfiles/.bashrc $HOME/
+ln -sf $HOME/.dotfiles/.config/fish/ $HOME/.config/
+ln -sf $HOME/.dotfiles/.zshrc $HOME/
 ```
 
 ### Upgrade

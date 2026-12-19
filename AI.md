@@ -59,7 +59,7 @@ curl -fsSL https://claude.ai/install.sh | bash
 Create a symbolic link to update configuration.
 
 ```bash
-ln -sf /home/xianwen/.dotfiles/.claude/settings.json ~/.claude/
+ln -sf $HOME/.dotfiles/.claude/settings.json $HOME/.claude/
 ```
 
 [Replace the API key](https://openrouter.ai/docs/cookbook/coding-agents/claude-code-integration#step-2-connect-claude-to-openrouter) with your own key.
@@ -171,9 +171,9 @@ curl -fsSL https://mimo.xiaomi.com/install | bash -s -- --no-modify-path
 Create a symbolic link to add MiMo Code to PATH.
 
 ```bash
-ln -sf /home/xianwen/.dotfiles/.bashrc ~/
-ln -sf /home/xianwen/.dotfiles/.config/fish/ ~/.config/
-ln -sf /home/xianwen/.dotfiles/.zshrc ~/
+ln -sf $HOME/.dotfiles/.bashrc $HOME/
+ln -sf $HOME/.dotfiles/.config/fish/ $HOME/.config/
+ln -sf $HOME/.dotfiles/.zshrc $HOME/
 ```
 
 ### Upgrade
