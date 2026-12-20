@@ -230,7 +230,7 @@ ln -sfT $HOME/.dotfiles/windows/fonts/ $HOME/.local/share/fonts/windows-user
 Create a symbolic link to update configuration.
 
 ```bash
-ln -sf $HOME/.dotfiles/.config/kitty/ $HOME/.config/
+ln -sf $HOME/.dotfiles/.config/kitty/kitty.conf $HOME/.config/kitty/
 ```
 
 ### Update
