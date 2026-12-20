@@ -210,6 +210,45 @@ Then install Homebrew as normal. After that, reset the buffer to default size.
 git config --global http.postBuffer 1M
 ```
 
+## kitty
+
+### Install
+
+Install kitty.
+
+```bash
+brew install kitty
+```
+
+Create symbolic links to add fonts.
+
+```bash
+ln -sfT /mnt/c/Windows/Fonts/ $HOME/.local/share/fonts/windows-system
+ln -sfT $HOME/.dotfiles/windows/fonts/ $HOME/.local/share/fonts/windows-user
+```
+
+Create a symbolic link to update configuration.
+
+```bash
+ln -sf $HOME/.dotfiles/.config/kitty/ $HOME/.config/
+```
+
+### Update
+
+Update kitty.
+
+```bash
+brew upgrade kitty
+```
+
+### Uninstall
+
+Uninstall kitty.
+
+```bash
+brew uninstall kitty
+```
+
 ## fish
 
 ### Install
