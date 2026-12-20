@@ -220,6 +220,12 @@ Install kitty.
 brew install kitty
 ```
 
+Generate the theme file, e.g., Default.conf.
+
+```bash
+kitten themes
+```
+
 Create symbolic links to add fonts.
 
 ```bash
