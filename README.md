@@ -214,6 +214,12 @@ git config --global http.postBuffer 1M
 
 ### Install
 
+Install prerequisite.
+
+```bash
+brew install imagemagick
+```
+
 Install kitty.
 
 ```bash
