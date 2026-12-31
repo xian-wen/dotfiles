@@ -15,6 +15,7 @@ return {
     opts = {
       bigfile = {},
       input = {},
+      image = {},
       quickfile = {},
       statuscolumn = {},
       words = {},
