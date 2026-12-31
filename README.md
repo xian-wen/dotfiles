@@ -239,9 +239,9 @@ Create a symbolic link to update configuration.
 ln -sf $HOME/.dotfiles/.config/kitty/kitty.conf $HOME/.config/kitty/
 ```
 
-### Update
+### Upgrade
 
-Update kitty.
+Upgrade kitty.
 
 ```bash
 brew upgrade kitty
