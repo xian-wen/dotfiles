@@ -714,6 +714,14 @@ _`checkhealth codeium`: WARNING No heartbeat executed_
 export no_proxy=127.0.0.1
 ```
 
+_Client marksman quit with exit code 0 and signal 6._
+
+Install the ICU runtime package for Ubuntu 26.04.
+
+```bash
+sudo apt install libicu78
+```
+
 ## LazyVim
 
 ### Install
